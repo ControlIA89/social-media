@@ -97,9 +97,18 @@
 | 2026-11-27 | storia (Instagram, 14:00) | Budget 2027 | Budget dei costi in 4 passi (rimando al carosello) | - |
 | 2026-11-27 | storia (Instagram, 17:00) | Controllo di gestione | Un centro di costo, un responsabile | - |
 | 2026-11-27 | storia (Instagram, 20:00) | AI per la finanza | Prima dell'AI, i dati in ordine (con indirizzo della libreria) | - |
+| 2026-11-30 | storia (Instagram, 20:00) | Budget 2027 | Dicembre: il budget si chiude (recupero: unico orario ancora futuro) | - |
+| 2026-12-01 | reel (Instagram, 12:30, 14,2 s) | Budget 2027 | Chiudi il budget vendite 2027 in 3 passi (clienti, prezzi, mesi) | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-01 | storia (Instagram, 8:00) | Budget 2027 | I clienti nuovi vanno a parte | - |
+| 2026-12-01 | storia (Instagram, 11:00) | Controllo di gestione | Guarda prima il margine (margine di contribuzione) | - |
+| 2026-12-01 | storia (Instagram, 14:00) | Budget 2027 | Budget vendite in 3 passi (rimando al reel) | - |
+| 2026-12-01 | storia (Instagram, 17:00) | Budget 2027 | Gli sconti vanno nel budget (prezzo netto) | - |
+| 2026-12-01 | storia (Instagram, 20:00) | Controllo di gestione | Ogni commessa ha il suo margine (con indirizzo della libreria) | - |
 
 Già programmati su richiesta di Emanuele (17 nov): il post Instagram del 18 e del 19 novembre e il post LinkedIn del 18 novembre sono le righe qui sopra. Per quei giorni prepara solo le 5 storie, senza un altro post.
 
 Già programmati su richiesta di Emanuele (20 nov): un reel su come usare Claude alle 18:30 il 21, 22 e 23 novembre (righe qui sopra). Il 21 novembre mattina sono stati programmati in anticipo anche post, storie e LinkedIn del 22 e del 23 (righe qui sopra): per quei giorni non serve altro. Il 20 novembre non è uscito nulla (esecuzione fallita per limite di utilizzo).
 
 Indicazione di Emanuele del 26 nov: più contenuti sul controllo di gestione in generale (budget 2027 a circa un terzo) e uno o due reel a settimana sulle novità di Claude, extra alle 18:30. I reel del 26 e del 28 novembre alle 18:30 (righe qui sopra) sono già programmati: non contano come post delle 12:30 e non vanno ripetuti.
+
+Il 28 novembre (post delle 12:30 e storie), il 29 e il 30 novembre (tranne la storia delle 20:00 del 30) non è uscito nulla: in Postiz non c'era niente di programmato quando è partita l'esecuzione del 30 novembre sera. Lunedì 30 novembre è saltato anche il post LinkedIn delle 13:00.
