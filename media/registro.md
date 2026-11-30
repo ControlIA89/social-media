@@ -98,7 +98,7 @@
 | 2026-11-27 | storia (Instagram, 17:00) | Controllo di gestione | Un centro di costo, un responsabile | - |
 | 2026-11-27 | storia (Instagram, 20:00) | AI per la finanza | Prima dell'AI, i dati in ordine (con indirizzo della libreria) | - |
 | 2026-11-30 | storia (Instagram, 20:00) | Budget 2027 | Dicembre: il budget si chiude (recupero: unico orario ancora futuro) | - |
-| 2026-12-01 | reel (Instagram, 12:30, 14,2 s) | Budget 2027 | Chiudi il budget vendite 2027 in 3 passi (clienti, prezzi, mesi) | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-01 | reel (Instagram, 12:30, 14,2 s, musica Satie su richiesta di Emanuele, solo questo reel) | Budget 2027 | Chiudi il budget vendite 2027 in 3 passi (clienti, prezzi, mesi) | BUDGET (guida Previsione di cassa a 13 settimane) |
 | 2026-12-01 | storia (Instagram, 8:00) | Budget 2027 | I clienti nuovi vanno a parte | - |
 | 2026-12-01 | storia (Instagram, 11:00) | Controllo di gestione | Guarda prima il margine (margine di contribuzione) | - |
 | 2026-12-01 | storia (Instagram, 14:00) | Budget 2027 | Budget vendite in 3 passi (rimando al reel) | - |
