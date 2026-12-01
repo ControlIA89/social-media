@@ -104,6 +104,13 @@
 | 2026-12-01 | storia (Instagram, 14:00) | Budget 2027 | Budget vendite in 3 passi (rimando al reel) | - |
 | 2026-12-01 | storia (Instagram, 17:00) | Budget 2027 | Gli sconti vanno nel budget (prezzo netto) | - |
 | 2026-12-01 | storia (Instagram, 20:00) | Controllo di gestione | Ogni commessa ha il suo margine (con indirizzo della libreria) | - |
+| 2026-12-02 | carosello (Instagram, 12:30, 6 immagini) | Budget 2027 | Budget del personale in 4 passi (organico, cosa cambia, costo azienda, mesi) | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-02 | carosello (LinkedIn, 13:00) | Budget 2027 | Budget del personale in 4 passi, stesse immagini, ControlIA come testo (pagina non trovata dalla menzione), invito a seguire Instagram | domanda: una riga sola o una riga per persona? |
+| 2026-12-02 | storia (Instagram, 8:00) | Budget 2027 | Il budget ha una versione sola | - |
+| 2026-12-02 | storia (Instagram, 11:00) | Controllo di gestione | Quanto devi vendere per coprire i costi? (punto di pareggio) | - |
+| 2026-12-02 | storia (Instagram, 14:00) | Budget 2027 | Budget del personale in 4 passi (rimando al carosello) | - |
+| 2026-12-02 | storia (Instagram, 17:00) | AI per la finanza | Chiedi all'AI i passaggi | - |
+| 2026-12-02 | storia (Instagram, 20:00) | Tesoreria e crediti | La cassa si ferma in tre posti (capitale circolante, con indirizzo della libreria) | - |
 
 Già programmati su richiesta di Emanuele (17 nov): il post Instagram del 18 e del 19 novembre e il post LinkedIn del 18 novembre sono le righe qui sopra. Per quei giorni prepara solo le 5 storie, senza un altro post.
 
