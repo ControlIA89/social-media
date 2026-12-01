@@ -112,3 +112,5 @@ Già programmati su richiesta di Emanuele (20 nov): un reel su come usare Claude
 Indicazione di Emanuele del 26 nov: più contenuti sul controllo di gestione in generale (budget 2027 a circa un terzo) e uno o due reel a settimana sulle novità di Claude, extra alle 18:30. I reel del 26 e del 28 novembre alle 18:30 (righe qui sopra) sono già programmati: non contano come post delle 12:30 e non vanno ripetuti.
 
 Il 28 novembre (post delle 12:30 e storie), il 29 e il 30 novembre (tranne la storia delle 20:00 del 30) non è uscito nulla: in Postiz non c'era niente di programmato quando è partita l'esecuzione del 30 novembre sera. Lunedì 30 novembre è saltato anche il post LinkedIn delle 13:00.
+
+Da fare, in attesa di conferma di Emanuele (1 dic): aggiungere al registro una colonna "esito" (portata, commenti per parola chiave, consegne). Checklist Budget 2027 pronta in `media/guide/budget-2027/` (non programmata; BUDGET non ancora cambiato).

@@ -1,6 +1,6 @@
 # Piano test ads: esca "Checklist Budget 2027 per PMI"
 
-Stato: bozza, da approvare. Budget: **da decidere con Emanuele** (nessuna cifra inventata).
+Stato: bozza, da approvare. Budget: **ipotesi di lavoro, da confermare** (vedi sotto). Nessuna spesa parte senza conferma esplicita di Emanuele.
 Valido per dicembre 2026, finché Budget 2027 è il tema prioritario.
 
 ## Perché un test e non una campagna
@@ -44,6 +44,13 @@ Non fissiamo soglie "buone" prese da fuori: si confrontano le due creatività tr
 - **Contrasto con l'ultima analisi**: il 29 nov era scritto "non preparare sponsorizzazioni a copertura". Qui Emanuele ha scelto di sì (1 dic) come test con obiettivo definito: l'indicazione resta valida per "coprire" giorni in cui non esce nulla.
 - Pochi dati: due settimane possono non bastare per una conclusione solida. Meglio dichiararlo.
 - Una checklist porta contatti curiosi, non per forza clienti. Il passo successivo (AI 4 Finance) va misurato in conversazioni, non in download.
+
+## Ipotesi di budget (da confermare)
+Non è un dato di mercato: è un tetto di perdita scelto per imparare.
+- **100 euro totali in 14 giorni** (circa 7 al giorno), divisi 70 al TOFU e 30 al BOFU.
+- Tetto massimo: 100 euro. Nessun rinnovo automatico; a fine test si decide a mano.
+- Perché questa cifra: abbastanza per far girare due creatività per due settimane, abbastanza piccola da non pesare se non funziona. Se Emanuele preferisce un'altra cifra, cambiano solo le proporzioni, non la struttura.
+- Costo massimo accettabile per un contatto con consenso: **non ipotizzabile da noi**. Va deciso da lui prima di partire (es. partendo da quanto vale per ControlIA una conversazione con una PMI).
 
 ## Da decidere con Emanuele
 1. Cifra totale del test e durata (14 giorni proposti).
