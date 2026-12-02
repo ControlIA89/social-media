@@ -111,6 +111,12 @@
 | 2026-12-02 | storia (Instagram, 14:00) | Budget 2027 | Budget del personale in 4 passi (rimando al carosello) | - |
 | 2026-12-02 | storia (Instagram, 17:00) | AI per la finanza | Chiedi all'AI i passaggi | - |
 | 2026-12-02 | storia (Instagram, 20:00) | Tesoreria e crediti | La cassa si ferma in tre posti (capitale circolante, con indirizzo della libreria) | - |
+| 2026-12-03 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Budget 2027 | Pianifica gli investimenti 2027 in 3 passi (elenco, date, fondi) | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-03 | storia (Instagram, 8:00) | Budget 2027 | L'ammortamento non è un'uscita (economico e cassa) | - |
+| 2026-12-03 | storia (Instagram, 11:00) | Controllo di gestione | Il mese si chiude a data fissa (chiusura mensile) | - |
+| 2026-12-03 | storia (Instagram, 14:00) | Budget 2027 | Investimenti 2027 in 3 passi (rimando al reel) | - |
+| 2026-12-03 | storia (Instagram, 17:00) | AI per la finanza | Dai all'AI un esempio | - |
+| 2026-12-03 | storia (Instagram, 20:00) | Budget 2027 / Tesoreria | Prima di investire, guarda la cassa (13 settimane, con indirizzo della libreria) | - |
 
 Già programmati su richiesta di Emanuele (17 nov): il post Instagram del 18 e del 19 novembre e il post LinkedIn del 18 novembre sono le righe qui sopra. Per quei giorni prepara solo le 5 storie, senza un altro post.
 
