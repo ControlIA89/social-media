@@ -117,6 +117,13 @@
 | 2026-12-03 | storia (Instagram, 14:00) | Budget 2027 | Investimenti 2027 in 3 passi (rimando al reel) | - |
 | 2026-12-03 | storia (Instagram, 17:00) | AI per la finanza | Dai all'AI un esempio | - |
 | 2026-12-03 | storia (Instagram, 20:00) | Budget 2027 / Tesoreria | Prima di investire, guarda la cassa (13 settimane, con indirizzo della libreria) | - |
+| 2026-12-04 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Budget 2027 | Controlla il budget 2027 in 3 passi prima di firmarlo (quadra, regge, scritto) | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-04 | video (LinkedIn, 13:00) | Budget 2027 | Tre controlli prima di firmare il budget, stesso video del reel, ControlIA come testo (pagina non trovata dalla menzione), invito a seguire Instagram | domanda: chi fa l'ultimo controllo prima dell'approvazione? |
+| 2026-12-04 | storia (Instagram, 8:00) | Budget 2027 | Il budget va approvato, non solo fatto | - |
+| 2026-12-04 | storia (Instagram, 11:00) | Controllo di gestione | Il magazzino è cassa ferma (scorte) | - |
+| 2026-12-04 | storia (Instagram, 14:00) | Budget 2027 | Controlla il budget in 3 passi (rimando al reel) | - |
+| 2026-12-04 | storia (Instagram, 17:00) | AI per la finanza / Budget 2027 | Fai criticare il budget all'AI | - |
+| 2026-12-04 | storia (Instagram, 20:00) | Budget 2027 / Tesoreria | Le banche stanno nel budget (rate, fidi, interessi, con indirizzo della libreria) | - |
 
 Già programmati su richiesta di Emanuele (17 nov): il post Instagram del 18 e del 19 novembre e il post LinkedIn del 18 novembre sono le righe qui sopra. Per quei giorni prepara solo le 5 storie, senza un altro post.
 
