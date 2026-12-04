@@ -48,3 +48,16 @@ ffmpeg -y -i reel.mp4 -i musica.wav -filter_complex "[1:a]lowpass=f=7000,highpas
 Lo stesso script suona anche `satie` e `pachelbel`: usali solo se Emanuele lo chiede. `musica_focus.py` (lo-fi) non si usa più.
 
 Serve il pacchetto Python `soundfile` (`pip install soundfile`). Controlla con ffprobe che il file finale abbia una traccia audio lunga quanto il video. Se la musica non si riesce a generare, pubblica il reel muto e segnalalo nel riepilogo.
+
+## Etichetta IA su Instagram
+
+Decisione di Emanuele del 4 dic 2026: ogni contenuto Instagram, post e storie, esce con l'impostazione Postiz `made_with_ai: true` (etichetta "Info IA" di Instagram). Non serve chiedere conferma. Dopo la programmazione controlla con l'elenco dei post che l'impostazione ci sia.
+
+## Serie per settore (intervista doppia)
+
+- Primo settore: hotellerie e B&B. Copioni nel documento Drive "Copioni hotellerie e BnB - intervista doppia" (cartella "ControlIA Social - Video/01 Copioni").
+- Emanuele interpreta entrambi i ruoli (albergatore e controller) e **non parla**: le battute vanno a schermo come fumetti o sottotitoli, con il Preludio di Bach sotto, come gli altri reel.
+- Le riprese arrivano in "ControlIA Social - Video/02 Riprese da montare/Hotellerie e BnB". Il montato va in "03 Montati da approvare".
+- Prova con personaggi animati: `generator/reel/avatar_hotel_kpi.py`, video in `media/prove/` (non pubblicato).
+- La risposta automatica a CONTROLLO manda la guida "Checklist chiusura mensile in 5 giorni": nominala così nell'invito.
+- Da decidere con Emanuele: giorni e orario della serie, e se esce anche su LinkedIn. Finché non lo dice, la serie non si programma.
