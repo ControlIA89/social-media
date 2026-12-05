@@ -61,3 +61,7 @@ Decisione di Emanuele del 4 dic 2026: ogni contenuto Instagram, post e storie, e
 - Prova con personaggi animati: `generator/reel/avatar_hotel_kpi.py`, video in `media/prove/` (non pubblicato).
 - La risposta automatica a CONTROLLO manda la guida "Checklist chiusura mensile in 5 giorni": nominala così nell'invito.
 - Da decidere con Emanuele: giorni e orario della serie, e se esce anche su LinkedIn. Finché non lo dice, la serie non si programma.
+
+## Campagne attive
+
+Prima di scegliere i temi leggi i file in `media/campagne/`. Una campagna con stato ATTIVA (o IN ATTESA, se la sua condizione di partenza è soddisfatta) vale più del tema prioritario nelle sue date, ma non cambia le regole fisse di questo file. Oggi: `media/campagne/1mese.md` (guida "Claude al lavoro in 30 giorni", parola chiave 1MESE).
