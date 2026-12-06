@@ -134,3 +134,22 @@ Indicazione di Emanuele del 26 nov: più contenuti sul controllo di gestione in 
 Il 28 novembre (post delle 12:30 e storie), il 29 e il 30 novembre (tranne la storia delle 20:00 del 30) non è uscito nulla: in Postiz non c'era niente di programmato quando è partita l'esecuzione del 30 novembre sera. Lunedì 30 novembre è saltato anche il post LinkedIn delle 13:00.
 
 Da fare, in attesa di conferma di Emanuele (1 dic): aggiungere al registro una colonna "esito" (portata, commenti per parola chiave, consegne). Checklist Budget 2027 pronta in `media/guide/budget-2027/` (non programmata; BUDGET non ancora cambiato).
+| 2026-12-06 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Budget 2027 | Tre scenari, non uno (base, prudente, favorevole) | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-06 | storie (Instagram, 8-11-14-17-20) | Budget 2027 / Controllo / AI / Tesoreria | Vendite che calano; costi fissi o variabili; tre scenari (rimando al reel); caso peggiore con l'AI; mese più basso e fido | - |
+| 2026-12-07 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Controllo di gestione | Budget contro consuntivo in 3 passi (confronta, spiega, decidi) | CONTROLLO (guida Checklist chiusura mensile in 5 giorni) |
+| 2026-12-07 | video (LinkedIn, 13:00) | Controllo di gestione | Budget contro consuntivo, stesso video del reel, ControlIA come testo, invito a seguire Instagram | domanda: ogni quanto confrontate budget e consuntivo? |
+| 2026-12-07 | storie (Instagram, 8-11-14-17-20) | Budget / Controllo / AI | Budget dopo la firma; prezzo, quantità o costo; budget contro consuntivo (reel); l'AI allinea i file; chiudi il mese in 5 giorni | - |
+| 2026-12-08 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Budget 2027 | I driver del budget: volumi, prezzo, incasso | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-08 | storie (Instagram, 8-11-14-17-20) | Budget / Controllo / AI / Tesoreria | 3 numeri che muovono tutto; indicatore per responsabile; driver (reel); quale driver pesa; giorni di ritardo = cassa ferma | - |
+| 2026-12-09 | carosello (Instagram, 12:30, 6 immagini) | Budget 2027 | Rivedi il budget in corso d'anno in 4 passi | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-09 | carosello (LinkedIn, 13:00) | Budget 2027 | Revisione del budget in corso d'anno, stesse immagini, ControlIA come testo, invito a seguire Instagram | domanda: il budget viene rivisto in corso d'anno? |
+| 2026-12-09 | storie (Instagram, 8-11-14-17-20) | Budget / Controllo / AI | Budget vecchio a marzo; riunione a data fissa; revisione (carosello); l'AI aggiorna i totali; forecast | - |
+| 2026-12-10 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude in pratica | Dal report alla procedura AI in 3 passi | METODO (guida Da report a procedura AI) |
+| 2026-12-10 | storie (Instagram, 8-11-14-17-20) | AI / Controllo / Budget | Non riscrivere la richiesta; cosa si ripete ogni mese; procedura AI (reel); esempio fatto bene; procedura del budget | - |
+| 2026-12-11 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Budget di cassa | Il budget di cassa sbaglia nei tempi (ordine, fattura, incasso) | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-11 | video (LinkedIn, 13:00) | Budget di cassa | Tre date da non confondere, stesso video del reel, ControlIA come testo, invito a seguire Instagram | domanda: giorni tra fattura e incasso? |
+| 2026-12-11 | storie (Instagram, 8-11-14-17-20) | Cassa / Controllo / AI / Tesoreria | Vendere non è incassare; il cliente paga quando dice; tempi (reel); l'AI legge lo scaduto; chi sollecita | - |
+| 2026-12-12 | reel (Instagram, 12:30, 14,2 s, musica Bach) | AI per la finanza (offerta ControlIA) | Dove l'AI restituisce ore: tesoreria, crediti, reporting | FINANCE (guide gratuite) |
+| 2026-12-12 | storie (Instagram, 8-11-14-17-20) | AI / Budget | Dove l'AI restituisce ore; a che punto sei col budget; ore restituite (reel); regola dati a semaforo; calendario del budget | - |
+
+Programmati il 6 dic 2026 (sera prima assente: la routine serale non ha preparato dal 5 dic in poi). Tutti con made_with_ai true. Campagna 1MESE non avviata: l'indirizzo del PDF non è verificabile da qui.
