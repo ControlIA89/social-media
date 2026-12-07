@@ -172,3 +172,5 @@ Cambio tema del 7 dic 2026 (richiesta di Emanuele): dal 13 dic il tema prioritar
 | 2026-12-18 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Claude legge i dati; sola lettura; carosello; server MCP (repo); GDPR | - |
 | 2026-12-19 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude for Finance | La cassa a 13 settimane con Claude | BUDGET (guida Previsione di cassa a 13 settimane) |
 | 2026-12-19 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Sabato guarda la cassa; due scadenziari; reel; settimana più bassa; domani | - |
+
+Controllo del 7 dic 2026 (sera): per l'8 dic in Postiz ci sono già reel delle 12:30 e 5 storie, tutti con made_with_ai true: non è stato creato nulla. Il post LinkedIn di lunedì 7 dic alle 13:00 (riga qui sopra) non risulta in Postiz, né pubblicato né in coda: non è uscito oppure è stato cancellato. Non è stato riprogrammato perché l'orario era già passato.
