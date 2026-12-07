@@ -153,3 +153,22 @@ Da fare, in attesa di conferma di Emanuele (1 dic): aggiungere al registro una c
 | 2026-12-12 | storie (Instagram, 8-11-14-17-20) | AI / Budget | Dove l'AI restituisce ore; a che punto sei col budget; ore restituite (reel); regola dati a semaforo; calendario del budget | - |
 
 Programmati il 6 dic 2026 (sera prima assente: la routine serale non ha preparato dal 5 dic in poi). Tutti con made_with_ai true. Campagna 1MESE non avviata: l'indirizzo del PDF non è verificabile da qui.
+
+Cambio tema del 7 dic 2026 (richiesta di Emanuele): dal 13 dic il tema prioritario è Claude for Finance (Claude nei processi di finanza, con repository GitHub verificati). Sostituisce Budget 2027. 7-12 dic invariati. Repo citati e verificati il 7 dic: anthropics/skills, anthropics/financial-services (Apache 2.0), anthropics/claude-cookbooks (MIT), modelcontextprotocol/servers (Apache 2.0 e MIT). ControlIA89/skilldatabase non verificato (pagina non raggiungibile): non citato.
+| 2026-12-13 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude for Finance | La chiusura del mese con Claude: 3 attività | METODO (guida Da report a procedura AI) |
+| 2026-12-13 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Claude non è una chat; cosa si ripete a fine mese; reel; agente Month-End Closer (repo); dati finti | - |
+| 2026-12-14 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude for Finance | Riconciliazioni: Claude trova le differenze | CONTROLLO (guida Checklist chiusura mensile in 5 giorni) |
+| 2026-12-14 | video (LinkedIn, 13:00) | Claude for Finance | Riconciliazioni, stesso video, link anthropics/financial-services | domanda: chi chiude gli scarti? |
+| 2026-12-14 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Lunedì riconciliazione; tre cause; reel; GL Reconciler (repo); chi firma | - |
+| 2026-12-15 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude for Finance | Claude sul tuo file Excel: 3 regole (copia, formule, totali) | FINANCE (guide gratuite) |
+| 2026-12-15 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Excel resta lo strumento; mai sull'originale; reel; Claude in Excel è in beta; quadratura | - |
+| 2026-12-16 | carosello (Instagram, 12:30, 6 immagini) | Claude for Finance | 4 repository per partire con Claude | METODO (guida Da report a procedura AI) |
+| 2026-12-16 | carosello (LinkedIn, 13:00) | Claude for Finance | 4 repository, stesse immagini, link cliccabili | domanda: quale repository provate per primo? |
+| 2026-12-16 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Esempi seri; un repository non è un prodotto; carosello; licenze; LinkedIn | - |
+| 2026-12-17 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude for Finance | Una skill è una procedura scritta una volta | METODO (guida Da report a procedura AI) |
+| 2026-12-17 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Cos'è una skill; quale attività; reel; anthropics/skills; sollecito | - |
+| 2026-12-18 | carosello (Instagram, 12:30, 6 immagini) | Claude for Finance | MCP: collega Claude ai tuoi dati | METODO (guida Da report a procedura AI) |
+| 2026-12-18 | carosello (LinkedIn, 13:00) | Claude for Finance | MCP, stesse immagini, link modelcontextprotocol/servers | domanda: quali dati colleghereste per primi? |
+| 2026-12-18 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Claude legge i dati; sola lettura; carosello; server MCP (repo); GDPR | - |
+| 2026-12-19 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude for Finance | La cassa a 13 settimane con Claude | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-19 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Sabato guarda la cassa; due scadenziari; reel; settimana più bassa; domani | - |
