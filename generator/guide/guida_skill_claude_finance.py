@@ -1,4 +1,4 @@
-"""Guida PDF "Le prime 5 skill di Claude per la finanza" (esca per la parola chiave SKILL).
+"""Guida PDF "Claude for Finance" (esca per la parola chiave SKILL).
 Stesso stile della checklist Budget 2027. Nessun numero o risultato inventato.
 Fatti su Claude: documentazione ufficiale Anthropic (support.claude.com, "What are skills"), consultata il 8 dic 2026.
 Uso: python3 guida_skill_claude_finance.py [uscita.pdf]"""
@@ -26,8 +26,8 @@ def cover(c):
     bg(c)
     c.setFont("MONOB", 11); c.setFillColor(GREY)
     c.drawString(MX, H - 70, "// guida pratica  ·  claude for finance")
-    rich(c, MX, H - 140, [("Le prime ", "b"), ("5 skill", "i")], 50)
-    rich(c, MX, H - 196, [("di Claude per la finanza", "b")], 30)
+    rich(c, MX, H - 140, [("Claude ", "b"), ("for Finance", "i")], 46)
+    rich(c, MX, H - 196, [("le prime 5 skill da scrivere", "b")], 28)
     y = para(c, H - 240, "Una skill è una procedura scritta una volta e riusata ogni mese. Qui trovi un modello da copiare e cinque procedure da cui partire: chiusura, riconciliazioni, solleciti, cassa e pagina per chi firma.", 13, W - 2 * MX - 20, 19)
     y -= 12
     y = window(c, MX, y, W - 2 * MX, 238, "// cosa ottieni", "3 risultati")
@@ -144,7 +144,7 @@ def page_fine(c):
         "github.com/anthropics/financial-services: agenti di esempio per la finanza, licenza Apache 2.0. Producono bozze: la firma resta umana.",
         "github.com/anthropics/claude-cookbooks: esempi di codice, licenza MIT.",
         "github.com/modelcontextprotocol/servers: server MCP di riferimento, licenze Apache 2.0 e MIT."], "link")
-    y = para(c, y, "Guida di metodo a scopo informativo. Non è una consulenza fiscale, legale o di investimento. L'AI può sbagliare: verifica sempre i risultati.", 10, lead=13)
+    y = para(c, y, "Guida indipendente di ControlIA, non un prodotto Anthropic. Metodo a scopo informativo: non è una consulenza fiscale, legale o di investimento. L'AI può sbagliare: verifica sempre i risultati.", 10, lead=13)
     y -= 18
     y = window(c, MX, y, W - 2 * MX, 150, "// e adesso?", "prossimo passo")
     rich(c, MX + 22, y - 32, [("Scrivi la ", "b"), ("prima skill", "i")], 19)
@@ -161,7 +161,7 @@ def page_fine(c):
 
 def build(out):
     c = canvas.Canvas(out, pagesize=(W, H))
-    c.setTitle("Le prime 5 skill di Claude per la finanza")
+    c.setTitle("Claude for Finance: le prime 5 skill da scrivere")
     c.setAuthor("Emanuele Franzini - ControlIA")
     for p in (cover, page_intro, page_modello, page_skill_a, page_skill_b, page_fine):
         p(c)
@@ -169,6 +169,6 @@ def build(out):
 
 
 if __name__ == "__main__":
-    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.dirname(g.HERE)), "media", "guide", "skill-claude-finance", "guida_5_skill_claude_finanza.pdf")
+    out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.dirname(g.HERE)), "media", "guide", "skill-claude-finance", "guida_claude_for_finance.pdf")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     build(out); print(out)
