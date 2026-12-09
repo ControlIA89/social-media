@@ -49,6 +49,18 @@ Lo stesso script suona anche `satie` e `pachelbel`: usali solo se Emanuele lo ch
 
 Serve il pacchetto Python `soundfile` (`pip install soundfile`). Controlla con ffprobe che il file finale abbia una traccia audio lunga quanto il video. Se la musica non si riesce a generare, pubblica il reel muto e segnalalo nel riepilogo.
 
+## Stile standard dei post Instagram delle 12:30 (decisione di Emanuele del 9 dic 2026)
+
+Vale per reel e caroselli. Schema fisso: titolo diretto (una promessa o una frase netta), 3 o 4 passi numerati, ruolo dell'AI ("L'AI prepara / ordina / segnala"), la decisione che resta a chi firma, il metodo ControlIA ("È il metodo che uso in ControlIA"), un solo invito con parola chiave e guida nominata, chiusura "Contenuto realizzato con il supporto dell'intelligenza artificiale."
+
+Alternanza: giorni alterni tra contenuti Claude for Finance (tema in vigore dal 13 dic) e contenuti budget / controllo di gestione scritti con lo stesso schema. Non cambiare ciò che è già programmato; applica l'alternanza ai giorni liberi.
+
+Parole chiave: solo quelle con risposta automatica (FINANCE, BUDGET, CONTROLLO, METODO, SKILL). Mappatura per le bozze di Emanuele: CHIUSURA, MARGINE, NUMERI -> CONTROLLO; CASSA, PERSONALE, SCENARI -> BUDGET; CREDITI, AUDIT -> FINANCE.
+
+Dati: niente cifre non verificate. Le ipotesi (es. "ricavi -10%") vanno dichiarate di esempio. Il "134 contenuti archiviati" della bozza AUDIT non è verificato: non usarlo senza conferma di Emanuele.
+
+Generatore: `generator/reel/contenuti_2026_12_20_23.py` è il modello per i prossimi (SPEC per i reel, STORIE, carosello con `passo`).
+
 ## Etichetta IA su Instagram
 
 Decisione di Emanuele del 4 dic 2026: ogni contenuto Instagram, post e storie, esce con l'impostazione Postiz `made_with_ai: true` (etichetta "Info IA" di Instagram). Non serve chiedere conferma. Dopo la programmazione controlla con l'elenco dei post che l'impostazione ci sia.

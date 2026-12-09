@@ -174,3 +174,15 @@ Cambio tema del 7 dic 2026 (richiesta di Emanuele): dal 13 dic il tema prioritar
 | 2026-12-19 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Sabato guarda la cassa; due scadenziari; reel; settimana più bassa; domani | - |
 
 Controllo del 7 dic 2026 (sera): per l'8 dic in Postiz ci sono già reel delle 12:30 e 5 storie, tutti con made_with_ai true: non è stato creato nulla. Il post LinkedIn di lunedì 7 dic alle 13:00 (riga qui sopra) non risulta in Postiz, né pubblicato né in coda: non è uscito oppure è stato cancellato. Non è stato riprogrammato perché l'orario era già passato.
+
+Alternanza del 9 dic 2026 (richiesta di Emanuele): 20 e 22 Claude for Finance, 21 e 23 stile budget/controllo (bozze NUMERI e SCENARI, parole chiave riportate su CONTROLLO e BUDGET). 10-19 dic invariati.
+| 2026-12-20 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude for Finance | Il commento agli scostamenti con Claude | CONTROLLO (guida Checklist chiusura mensile in 5 giorni) |
+| 2026-12-20 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Prepara la settimana; tre cause; reel; bozza; firma | - |
+| 2026-12-21 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Controllo di gestione | Il lunedì guardo 3 numeri, non 30 report | CONTROLLO (guida Checklist chiusura mensile in 5 giorni) |
+| 2026-12-21 | video (LinkedIn, 13:00) | Controllo di gestione | Tre numeri del lunedì, stesso video | domanda: quali 3 numeri guardate il lunedì? |
+| 2026-12-21 | storie (Instagram, 8-11-14-17-20) | Controllo di gestione | 3 numeri; una pagina; reel; l'AI prepara; se peggiora | - |
+| 2026-12-22 | reel (Instagram, 12:30, 14,2 s, musica Bach) | Claude for Finance | Prima di fidarti di un numero di Claude: fonte, quadratura, eccezioni | FINANCE (guide gratuite) |
+| 2026-12-22 | storie (Instagram, 8-11-14-17-20) | Claude for Finance | Fonte; quadratura; reel; dati finti | - |
+| 2026-12-23 | carosello (Instagram, 12:30, 6 immagini) | Budget 2027 | Se i ricavi calano del 10% (ipotesi di esempio): tre scenari e soglia | BUDGET (guida Previsione di cassa a 13 settimane) |
+| 2026-12-23 | carosello (LinkedIn, 13:00) | Budget 2027 | Scenari, stesse immagini | domanda: soglia scritta prima? |
+| 2026-12-23 | storie (Instagram, 8-11-14-17-20) | Budget 2027 | Scenari; driver; soglia | - |
