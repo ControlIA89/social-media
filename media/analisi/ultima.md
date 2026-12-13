@@ -1,13 +1,17 @@
-# Indicazioni dall'ultima analisi (29 nov 2026)
+# Indicazioni dall'ultima analisi (13 dic 2026)
 
-Valgono per chi prepara i contenuti. Non cambiano le regole fisse del PLAYBOOK.
+Valgono per chi prepara i contenuti nei giorni ancora liberi. Non cambiano le regole fisse del PLAYBOOK né ciò che è già programmato.
 
-- Reel: 12–15 secondi, promessa del risultato nei primi 2 secondi, massimo 4 scene. Scrivi la durata (secondi) di ogni reel nel registro: oggi manca. Obiettivo: tempo medio di visione sopra 5 s (ora 3,6 s).
-- Per portata il reel batte il feed: reel 34–123 persone raggiunte, carosello/immagine 8–19. Carosello solo se riusato per LinkedIn, al massimo 2 a settimana; niente immagine singola.
-- I reel serali (18:30) sulle novità di Claude hanno la portata più alta. Non ripetere lo stesso argomento a distanza di giorni (Claude Sheets è uscito il 26 e il 28 nov).
-- Budget 2027 resta il tema prioritario fino a dicembre. Gancio del reel budget: il risultato per il lettore ("Chiudi il budget in 5 passi"), non l'azione dello strumento ("te lo prepara Claude").
-- Un solo invito per contenuto, con la guida nominata (titolo a schermo e in didascalia): "scrivi METODO, ti mando Da report a procedura AI". Niente inviti senza risorsa.
-- Ogni link alla libreria, anche nelle risposte ai commenti, ha `?utm_source=instagram&utm_campaign=<parola chiave>`. Le risposte del 21, 23 e 27 nov erano senza.
-- Storie: almeno una al giorno con adesivo link alla libreria (stesso UTM). Una sola idea per storia.
+- LinkedIn: chiudi ogni post con la guida nominata e il link `controlia.it/libreria?utm_source=linkedin&utm_campaign=<parola chiave>`. Togli "Seguimi anche su Instagram": in due settimane ha portato 1 follower e 0 visite al sito.
+- LinkedIn esce lunedì, mercoledì e venerdì: il lunedì è saltato il 30 nov e il 7 dic. La sera prima controlla che il post sia in coda.
+- Reel: nei giorni Claude for Finance dell'alternanza, due a settimana escono alle 18:30 invece che alle 12:30. I serali di novembre raggiungevano 80–144 persone, quelli delle 12:30 di dicembre 11–47.
+- Prima scena del reel: l'errore o il beneficio per chi guarda ("Vendite giuste, cassa sbagliata"), non l'indice ("X in 3 passi"). I passi numerati vengono dopo. Obiettivo: tempo medio di visione sopra 5 s (ora 3,8 s su 14,2).
+- Varia l'apertura da un giorno all'altro: sette reel con la stessa prima scena sembrano lo stesso reel.
+- Non riprendere un tema uscito negli ultimi 30 giorni: controlla il registro. Già ripetuti: tre scenari, budget contro consuntivo, revisione del budget, dal report alla procedura.
+- Carosello su Instagram solo nei giorni in cui serve anche per LinkedIn (7–12 persone raggiunte in feed).
+- Un solo invito per contenuto, con parola chiave e guida nominata, a schermo e in didascalia. Continua così.
+- Ogni link alla libreria da Instagram ha `?utm_source=instagram&utm_campaign=<parola chiave>`.
+- Storie: una sola idea per storia. Gli adesivi link non risultano nelle storie programmate: segnala nel riepilogo se non si possono mettere.
+- Scrivi nel registro durata e orario di ogni reel (la durata c'è, continua).
 - Non preparare sponsorizzazioni a copertura. Niente cifre di risultato inventate.
-- Pubblica tutti i giorni previsti: il 28 e il 29 nov sono mancati post e storie.
+- Pubblica tutti i giorni previsti: sabato 5 dic non è uscito nulla.
