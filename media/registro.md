@@ -188,3 +188,5 @@ Alternanza del 9 dic 2026 (richiesta di Emanuele): 20 e 22 Claude for Finance, 2
 | 2026-12-23 | storie (Instagram, 8-11-14-17-20) | Budget 2027 | Scenari; driver; soglia | - |
 
 Nota 14 dic 2026: LinkedIn sospeso su richiesta di Emanuele. Cancellati da Postiz i post LinkedIn del 14, 16, 18, 21 e 23 dicembre (le righe LinkedIn sopra non sono più in coda). Instagram invariato.
+
+Controllo del 14 dic 2026 (sera): per martedì 15 dic in Postiz ci sono già il reel delle 12:30 (collaboratore controlia.it) e le 5 storie, tutti con made_with_ai true; in coda anche la storia delle 20:00 di oggi. Non è stato creato nulla. Martedì non è giorno LinkedIn; LinkedIn resta sospeso (nota qui sopra): finché la sospensione non viene tolta dal registro, le esecuzioni serali non riprogrammano i post LinkedIn.
