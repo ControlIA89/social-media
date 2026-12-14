@@ -2,6 +2,14 @@
 
 Guida tecnica per la sessione che ogni sera prepara i contenuti del giorno dopo.
 
+## LinkedIn: SOSPESO dal 14 dic 2026 (decisione di Emanuele)
+
+- NON programmare nessun post su LinkedIn (integrationId cmve6j5vq0zirr50yo7l7t0pp), né visivo né testo, finché Emanuele non approva il nuovo formato.
+- Il vecchio formato (visivo Instagram riusato + testo riscritto di 900-1500 caratteri) è abolito. Ignora le regole LinkedIn delle istruzioni del progetto e il riuso del visivo Instagram per LinkedIn.
+- Il 14 dic sono stati cancellati da Postiz tutti i post LinkedIn futuri (14, 16, 18, 21, 23 dic). Nel registro restano le righe LinkedIn storiche: non sono più programmate.
+- Il nuovo formato (post lunghi con esperienze vere in prima persona, skill omaggio come lead magnet, sponsorizzazione) è in definizione: non inventare aneddoti, clienti o numeri.
+- Instagram non cambia. I rimandi a "post LinkedIn di oggi" nelle didascalie Instagram vanno evitati finché LinkedIn è sospeso.
+
 ## Stile visivo (non cambiarlo)
 
 - Fondo carta a quadretti, schede tipo finestra con tre pallini, etichetta in monospace in alto (`// 01 · tema` e contatore `1/5`).

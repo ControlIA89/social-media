@@ -186,3 +186,5 @@ Alternanza del 9 dic 2026 (richiesta di Emanuele): 20 e 22 Claude for Finance, 2
 | 2026-12-23 | carosello (Instagram, 12:30, 6 immagini) | Budget 2027 | Se i ricavi calano del 10% (ipotesi di esempio): tre scenari e soglia | BUDGET (guida Previsione di cassa a 13 settimane) |
 | 2026-12-23 | carosello (LinkedIn, 13:00) | Budget 2027 | Scenari, stesse immagini | domanda: soglia scritta prima? |
 | 2026-12-23 | storie (Instagram, 8-11-14-17-20) | Budget 2027 | Scenari; driver; soglia | - |
+
+Nota 14 dic 2026: LinkedIn sospeso su richiesta di Emanuele. Cancellati da Postiz i post LinkedIn del 14, 16, 18, 21 e 23 dicembre (le righe LinkedIn sopra non sono più in coda). Instagram invariato.
