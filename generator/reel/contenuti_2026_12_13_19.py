@@ -85,7 +85,7 @@ STORIE = {
  (TOP, ["Un repository", "*non è un prodotto.*"], "check", "come si legge", ["è codice e documentazione", "va letto e adattato", "non si installa a occhi chiusi"], "il giudizio resta tuo"),
  (TOP, ["4 repository per", "*partire con Claude.*"], "num", "oggi sul profilo", ["Skills: esempi di skill", "Financial services: agenti", "Cookbooks: notebook", "Servers: MCP"], "oggi sul profilo: il carosello"),
  (TOP, ["Prima di usarlo,", "*leggi la licenza.*"], "pill", "tre licenze viste", [("Apache", "financial-services", NAVY), ("MIT", "claude-cookbooks", NAVY), ("per skill", "anthropics/skills", ORANGE)], "controlla sempre il file LICENSE"),
- (TOP, ["Su LinkedIn", "*trovi i link.*"], "check", "oggi alle 13", ["post con i quattro repository", "link cliccabili", "su Instagram i link non si aprono"], "cerca: Emanuele Franzini"),
+ (TOP, ["Cerca i nomi", "*su GitHub.*"], "check", "come trovarli", ["su Instagram i link non si aprono", "i nomi sono nel carosello di oggi", "leggi prima il file README"], "guide gratuite: controlia.it/libreria"),  # 15 dic: tolto il rimando a LinkedIn (sospeso)
 ],
 "2026-12-17": [
  (TOP, ["Cos'è una", "*skill di Claude?*"], "check", "in breve", ["una cartella di istruzioni", "con esempi e controlli", "Claude la usa quando serve"], "una procedura scritta una volta"),
