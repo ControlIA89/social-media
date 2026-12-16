@@ -63,7 +63,7 @@ Vale per reel e caroselli. Schema fisso: titolo diretto (una promessa o una fras
 
 Alternanza: giorni alterni tra contenuti Claude for Finance (tema in vigore dal 13 dic) e contenuti budget / controllo di gestione scritti con lo stesso schema. Non cambiare ciò che è già programmato; applica l'alternanza ai giorni liberi.
 
-Parole chiave: solo quelle con risposta automatica (FINANCE, BUDGET, CONTROLLO, METODO, SKILL). Mappatura per le bozze di Emanuele: CHIUSURA, MARGINE, NUMERI -> CONTROLLO; CASSA, PERSONALE, SCENARI -> BUDGET; CREDITI, AUDIT -> FINANCE.
+Parole chiave: solo quelle con risposta automatica (FINANCE, BUDGET, CONTROLLO, METODO, SKILL). Dal 16 dic 2026 Emanuele ha aggiunto GUIDA: solo per i contenuti sui widget di Claude ("ti mostro come si imposta"); la risposta automatica la configura lui, il testo proposto è nel registro. Mappatura per le bozze di Emanuele: CHIUSURA, MARGINE, NUMERI -> CONTROLLO; CASSA, PERSONALE, SCENARI -> BUDGET; CREDITI, AUDIT -> FINANCE.
 
 Dati: niente cifre non verificate. Le ipotesi (es. "ricavi -10%") vanno dichiarate di esempio. Il "134 contenuti archiviati" della bozza AUDIT non è verificato: non usarlo senza conferma di Emanuele.
 

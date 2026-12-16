@@ -13,15 +13,15 @@ from reels import Hd, header, T, tick, cta, frame, W, H, FPS, MX, S
 
 DAY = "2026-12-17"
 TOP = "novità di claude"
-SP = p.sp("widget_claude_home", TOP, ["Le tue *scadenze*", "sulla Home del", "telefono."], "", [], "", "",
+SP = p.sp("widget_claude_home", TOP, ["La *chiusura del*", "*mese* sulla Home", "del telefono."], "", [], "", "",
     ["Chiedi, collega,", "*aggiungi.*"],
     [("Chiedi", "descrivi il widget in chat"), ("Collega", "un'app o i siti che approvi"), ("Aggiungi", "alla schermata Home")],
     ["Claude *aggiorna.*", "Tu *verifichi.*"],
-    ["scadenze e riunioni di oggi", "attività aperte della chiusura", "aggiornato ogni 15-60 minuti"],
+    ["giorni alla chiusura del mese", "attività ancora aperte", "di solito ogni 15-60 minuti"],
     "in beta: piani Pro, Max e Ultra", "IN BETA", "FINANCE")
 # 16 dic sera, richiesta di Emanuele: scena con la bozza di creazione in chat e invito "Commenta GUIDA"
 # (la risposta automatica a GUIDA la attiva Emanuele; testo dei passaggi nel registro).
-PROMPT = ["Fammi un widget per la Home", "con le scadenze di oggi e le", "attività aperte della chiusura."]
+PROMPT = ["Fammi un widget con i giorni", "alla chiusura del mese e le", "attività ancora aperte."]
 
 
 def v2(fr, t):
@@ -75,18 +75,41 @@ def v1(fr, t):
             cx, cy = x0 + w / 2, y0 + h / 2
             d.rounded_rectangle([cx - w / 2 * q, cy - h / 2 * q, cx + w / 2 * q, cy + h / 2 * q], 34, fill=WHITE, outline=ORANGE, width=6)
         if q >= 1:
-            T(d, (MX + 75, 965), "widget di Claude · oggi", "MONO", 24, GREY, maxw=450)
-            for i, s in enumerate(["chiusura del mese", "report alla direzione", "solleciti da inviare"]):
-                yy = 1040 + i * 80
-                if pr(t, 1.55 + i * 0.3, 0.1) > 0:
-                    tick(d, MX + 75, yy, pr(t, 1.75 + i * 0.3, 0.1) > 0 and i == 0, 44, ORANGE if i == 0 else NAVY)
-                    T(d, (MX + 140, yy), s, "M600", 32, NAVY, maxw=400)
+            T(d, (MX + 75, 962), "chiusura del mese · esempio", "MONO", 24, GREY, maxw=450)
+            if pr(t, 1.5, 0.1) > 0:
+                T(d, (MX + 75, 1045), "3 giorni", "M800", 76, ORANGE, maxw=330)
+                T(d, (MX + 400, 1058), "alla fine", "M600", 28, GREY, maxw=140)
+            for i, x in enumerate(["5 attività ancora aperte", "prossima: riconciliazione"]):
+                yy = 1150 + i * 68
+                if pr(t, 1.9 + i * 0.3, 0.1) > 0:
+                    tick(d, MX + 75, yy, False, 40, NAVY)
+                    T(d, (MX + 135, yy), x, "M600", 30, NAVY, maxw=400)
     fr.layer(k, pr(t, 0.4), rise=70)
+
+
+IDEE = [("Solleciti", "chi richiamare oggi"), ("Riunioni", "la prossima, cosa sapere"), ("Scadenze", "i pagamenti della settimana")]
+
+
+def v3(fr, t):
+    """Altre tre idee concrete di widget per chi fa finanza (dati da calendario o app delle attività)."""
+    header(fr, TOP, 3, 4)
+    Hd(fr, t, [m.segs(l) for l in ["Altre tre", "*idee.*"]], size=92)
+    for i, (nm, q) in enumerate(IDEE):
+        st, y = 0.5 + i * 0.7, 700 + i * 245
+
+        def dr(d, i=i, nm=nm, q=q, st=st, y=y):
+            card(d, MX, y, 900, 215, f"idea {i + 2}", f"0{i + 2}", ORANGE if i == 0 else NAVY)
+            tick(d, MX + 40, y + 143, pr(t, st + 0.4, 0.1) > 0, 56, ORANGE)
+            T(d, (MX + 125, y + 143), nm, "M800", 44, NAVY, maxw=250)
+            T(d, (MX + 390, y + 143), q, "M600", 32, GREY, maxw=480)
+        fr.layer(dr, pr(t, st), rise=70)
+    if t > 2.6:
+        fr.layer(lambda d: T(d, (MX + 450, 1462), "in beta · piani Pro, Max e Ultra", "MONO", 28, GREY, "mm", maxw=840), pr(t, 2.6))
 
 
 def reel():
     R = m.build_reel(SP)
-    return [(v1, 3.2), (v2, 4.4), R[2], (cta(TOP, 4, 4, "GUIDA", ["Ti mostro come si imposta,", "passo per passo."]), 3.6)]
+    return [(v1, 3.2), (v2, 4.2), (v3, 3.8), (cta(TOP, 4, 4, "GUIDA", ["Ti mostro come si imposta,", "passo per passo."]), 3.6)]
 
 
 def run_reel():
@@ -116,8 +139,8 @@ def run_reel():
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", muto, "-i", wav, "-filter_complex",
                            "[1:a]lowpass=f=9000,highpass=f=40,loudnorm=I=-17:TP=-2[a]", "-map", "0:v", "-map", "[a]",
                            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
-                           os.path.join(out_dir, f"reel_{NAME}_rock_v2.mp4")])
-    frame(REEL, 0, REEL[0][1] - 0.3).save(os.path.join(out_dir, f"cover_{NAME}_v2.png"))
+                           os.path.join(out_dir, f"reel_{NAME}_rock_v4.mp4")])
+    frame(REEL, 0, REEL[0][1] - 0.3).save(os.path.join(out_dir, f"cover_{NAME}_v4.png"))
     sh = Image.new("RGB", (540 * 4, 960))
     for i, (_, d) in enumerate(REEL):
         sh.paste(frame(REEL, i, d - 0.3).resize((540, 960)), (540 * i, 0))
@@ -130,12 +153,18 @@ def run_reel():
 
 
 def run_storia():
-    """Rigenera le storie del 17 dic con la storia 3 (14:00) che rimanda al nuovo reel."""
-    st = list(m.STORIE[DAY])
-    st[2] = (TOP, ["Un widget di Claude", "*sulla Home.*"], "num", "oggi sul profilo",
-             ["Chiedi: descrivi il widget", "Collega: un'app che approvi", "Aggiungi: alla schermata Home"], "oggi sul profilo: il reel")
-    m.STORIE[DAY] = st
+    """17 dic: tutte e cinque le storie sui widget (richiesta di Emanuele: domani solo questo tema)."""
+    m.STORIE[DAY] = [
+     (TOP, ["Idea 1: la chiusura", "*del mese.*"], "check", "un widget di Claude", ["giorni alla chiusura del mese", "attività ancora aperte", "la prossima da fare"], "sulla Home del telefono"),
+     (TOP, ["Idea 2: i solleciti", "*di oggi.*"], "check", "dall'app delle attività", ["chi richiamare oggi", "per quale fattura", "chi se ne occupa"], "i dati li legge da un'app che approvi"),
+     (TOP, ["4 widget di Claude", "*per chi fa finanza.*"], "num", "oggi sul profilo", ["Chiusura del mese", "Solleciti e riunioni", "Scadenze della settimana"], "oggi sul profilo: il reel"),
+     (TOP, ["Idea 3: la prossima", "*riunione.*"], "check", "dal calendario", ["con chi e a che ora", "cosa sapere prima", "il pulsante per entrare"], "banca, soci, direzione"),
+     (TOP, ["Idea 4: le scadenze", "*della settimana.*"], "check", "dal calendario", ["i pagamenti in uscita", "cosa scade oggi", "cosa scade domani"], "in beta · come si imposta: GUIDA sul reel"),
+    ]
     m.run_storie(DAY)
+    import shutil
+    for i in range(1, 6):
+        shutil.copy(os.path.join(m.MEDIA, DAY, f"storia_{i}.png"), os.path.join(m.MEDIA, DAY, f"storia_{i}_w.png"))
 
 
 if __name__ == "__main__":
