@@ -9,7 +9,7 @@ from PIL import Image
 import contenuti_2026_12_06_12 as m
 import contenuti_2026_12_13_19 as p
 from render2 import NAVY, ORANGE, WHITE, GREY, SOFT, card, pr, ease
-from reels import Hd, header, T, tick, frame, W, H, FPS, MX, S
+from reels import Hd, header, T, tick, cta, frame, W, H, FPS, MX, S
 
 DAY = "2026-12-17"
 TOP = "novità di claude"
@@ -19,6 +19,42 @@ SP = p.sp("widget_claude_home", TOP, ["Le tue *scadenze*", "sulla Home del", "te
     ["Claude *aggiorna.*", "Tu *verifichi.*"],
     ["scadenze e riunioni di oggi", "attività aperte della chiusura", "aggiornato ogni 15-60 minuti"],
     "in beta: piani Pro, Max e Ultra", "IN BETA", "FINANCE")
+# 16 dic sera, richiesta di Emanuele: scena con la bozza di creazione in chat e invito "Commenta GUIDA"
+# (la risposta automatica a GUIDA la attiva Emanuele; testo dei passaggi nel registro).
+PROMPT = ["Fammi un widget per la Home", "con le scadenze di oggi e le", "attività aperte della chiusura."]
+
+
+def v2(fr, t):
+    header(fr, TOP, 2, 4)
+    Hd(fr, t, [m.segs(l) for l in ["Lo chiedi", "*in chat.*"]], size=92)
+
+    def a(d):
+        card(d, MX, 700, 900, 310, "chat con Claude", "tu")
+        d.rounded_rectangle([MX + 40, 800, MX + 860, 980], 36, fill=SOFT, outline=NAVY, width=4)
+        n = max(0, int((t - 0.6) * 40))
+        last = None
+        for i, l in enumerate(PROMPT):
+            sh = l[:n]
+            n -= len(l)
+            if sh:
+                T(d, (MX + 75, 845 + i * 46), sh, "M600", 34, NAVY, maxw=760)
+                last = (i, sh)
+            if n <= 0:
+                break
+    fr.layer(a, pr(t, 0.4), rise=70)
+
+    def b(d):
+        card(d, MX, 1040, 900, 300, "risposta di Claude", "bozza", NAVY)
+        d.rounded_rectangle([MX + 40, 1140, MX + 440, 1310], 28, fill=WHITE, outline=ORANGE, width=5)
+        for i, w in enumerate([300, 240, 270]):
+            yy = 1180 + i * 45
+            d.rounded_rectangle([MX + 70, yy - 13, MX + 96, yy + 13], 6, outline=NAVY, width=3)
+            d.rounded_rectangle([MX + 115, yy - 8, MX + 115 + w, yy + 8], 8, fill=SOFT)
+        for i, x in enumerate(["bozza del widget", "chiedi le modifiche", "poi lo aggiungi"]):
+            if pr(t, 3.2 + i * 0.25, 0.1) > 0:
+                tick(d, MX + 480, 1175 + i * 55, True, 38, ORANGE if i == 0 else NAVY)
+                T(d, (MX + 535, 1175 + i * 55), x, "M600", 30, NAVY, maxw=330)
+    fr.layer(b, pr(t, 2.9), rise=70)
 
 
 def v1(fr, t):
@@ -50,7 +86,7 @@ def v1(fr, t):
 
 def reel():
     R = m.build_reel(SP)
-    return [(v1, 3.2)] + R[1:]
+    return [(v1, 3.2), (v2, 4.4), R[2], (cta(TOP, 4, 4, "GUIDA", ["Ti mostro come si imposta,", "passo per passo."]), 3.6)]
 
 
 def run_reel():
@@ -80,15 +116,15 @@ def run_reel():
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", muto, "-i", wav, "-filter_complex",
                            "[1:a]lowpass=f=9000,highpass=f=40,loudnorm=I=-17:TP=-2[a]", "-map", "0:v", "-map", "[a]",
                            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
-                           os.path.join(out_dir, f"reel_{NAME}_rock.mp4")])
-    frame(REEL, 0, REEL[0][1] - 0.3).save(os.path.join(out_dir, f"cover_{NAME}.png"))
+                           os.path.join(out_dir, f"reel_{NAME}_rock_v2.mp4")])
+    frame(REEL, 0, REEL[0][1] - 0.3).save(os.path.join(out_dir, f"cover_{NAME}_v2.png"))
     sh = Image.new("RGB", (540 * 4, 960))
     for i, (_, d) in enumerate(REEL):
         sh.paste(frame(REEL, i, d - 0.3).resize((540, 960)), (540 * i, 0))
     sh.save(os.path.join(m.TMP, "sheet_widget.png"))
     sh2 = Image.new("RGB", (540 * 4, 960))
-    for i, tt in enumerate([0.6, 1.3, 2.0, 2.6]):
-        sh2.paste(frame(REEL, 0, tt).resize((540, 960)), (540 * i, 0))
+    for i, tt in enumerate([1.2, 2.2, 3.1, 4.2]):
+        sh2.paste(frame(REEL, 1, tt).resize((540, 960)), (540 * i, 0))
     sh2.save(os.path.join(m.TMP, "sheet_widget_v1.png"))
     print("done", NAME, dur)
 
