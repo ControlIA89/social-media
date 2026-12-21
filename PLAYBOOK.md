@@ -84,4 +84,4 @@ Decisione di Emanuele del 4 dic 2026: ogni contenuto Instagram, post e storie, e
 
 ## Campagne attive
 
-Prima di scegliere i temi leggi i file in `media/campagne/`. Una campagna con stato ATTIVA (o IN ATTESA, se la sua condizione di partenza è soddisfatta) vale più del tema prioritario nelle sue date, ma non cambia le regole fisse di questo file. Oggi: `media/campagne/1mese.md` (guida "Claude al lavoro in 30 giorni", parola chiave 1MESE).
+Prima di scegliere i temi leggi i file in `media/campagne/`. Una campagna con stato ATTIVA (o IN ATTESA, se la sua condizione di partenza è soddisfatta) vale più del tema prioritario nelle sue date, ma non cambia le regole fisse di questo file. Oggi: `media/campagne/obiettivi-2027.md` (ATTIVA dal 23 dic al 3 gen) e poi `media/campagne/1mese.md` (dal 4 gen 2027, guida "Claude al lavoro in 30 giorni", parola chiave 1MESE).

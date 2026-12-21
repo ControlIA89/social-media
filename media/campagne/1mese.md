@@ -5,9 +5,10 @@ Nelle date della campagna questo file vale più dell'indicazione "budget priorit
 
 ## Stato
 
-- **Stato: IN ATTESA DI PUBBLICAZIONE.** La guida è sul ramo `libreria-guida-30-giorni` del sito, non ancora online.
-- Condizione per partire: la pagina `https://www.controlia.it/downloads/claude-al-lavoro-30-giorni.pdf` risponde (controllala con WebFetch). Se non risponde, **non** usare la parola 1MESE né la guida: prepara i contenuti normali e scrivilo nel riepilogo.
-- Inizio: il giorno dopo la pubblicazione (previsto lunedì 7 dic 2026). Durata: 7 giorni. Poi la guida torna in rotazione come 1 contenuto su 4 fino al 31 dic.
+- **Stato: PROGRAMMATA, parte lunedì 4 gennaio 2027.** La guida è online dal 21 dic 2026 (pubblicata su main con l'ok di Emanuele; scheda visibile in `controlia.it/libreria`).
+- Controllo prima di partire: la pagina `https://www.controlia.it/libreria` mostra la scheda "Claude al lavoro in 30 giorni" (WebFetch non legge il PDF diretto, quindi controlla la pagina della libreria). Se la scheda non c'è, **non** usare 1MESE: prepara contenuti normali e scrivilo nel riepilogo.
+- Dal 23 dic al 3 gen vale la campagna `obiettivi-2027.md`: non usare 1MESE prima del 4 gen.
+- Inizio: 4 gen 2027. Durata: 7 giorni (4-10 gen). Poi la guida torna in rotazione come 1 contenuto su 4 fino al 31 gen.
 - Quando cambia lo stato, aggiorna questa sezione.
 
 ## La risorsa
