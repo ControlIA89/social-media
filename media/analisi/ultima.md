@@ -1,16 +1,16 @@
-# Indicazioni dall'ultima analisi (21 dic 2026)
+# Indicazioni dall'ultima analisi (27 dic 2026)
 
-Valgono per chi prepara i contenuti nei giorni ancora liberi. Non cambiano le regole fisse del PLAYBOOK né ciò che è già programmato o approvato da Emanuele.
+Valgono per chi prepara i contenuti. Non cambiano le regole fisse del PLAYBOOK, i calendari delle campagne (obiettivi 2027 fino al 3 gen, 1MESE dal 4 gen) né ciò che è già programmato o approvato da Emanuele.
 
-- Temi: rispetta l'alternanza del PLAYBOOK (Claude for Finance e controllo di gestione/budget a giorni alterni). Nella settimana 14–20 dic sono usciti 7 contenuti su 7 su Claude. Prima di scegliere un tema controlla il registro: non riprenderne uno degli ultimi 30 giorni (già ripetuti: cassa, scostamenti, budget contro consuntivo, tre scenari).
-- Prima scena del reel: la conseguenza per chi guarda o la novità concreta ("sulla Home del telefono"), non il nome della procedura ("X: Claude fa Y"). Il reel dei widget del 17 dic ha avuto 9,3 s di visione media su 14,8; gli altri 2,4–4,1 s. Obiettivo: sopra 5 s.
-- Varia l'apertura da un giorno all'altro. Sette reel con la stessa struttura in 3 passi sembrano lo stesso reel.
-- Carosello: tienilo quando il contenuto è una lista da salvare (nomi, passi da conservare). I due caroselli hanno fatto più salvataggi dei reel (2 su 25 persone). Non quotidiano.
-- Invito: uno solo per contenuto, con parola chiave e guida nominata, come ora. Nelle storie dei giorni di spesa aggiungi il rimando al link della libreria con `?utm_source=instagram&utm_campaign=<parola chiave>`: le 8 visite della settimana non hanno la campagna.
-- Il commento pubblico non basta come unico invito: nel riepilogo segnala se l'invito "Scrivimi in DM X" è possibile con le risposte automatiche configurate.
-- Non scrivere nel testo che la guida arriva "subito" se la risposta automatica non è verificata: nel riepilogo segnala le parole chiave senza risposta automatica attiva (FINANCE e GUIDA da confermare con Emanuele).
-- Orario: i reel delle 18:30 non sono stati provati. Se Emanuele non indica altro, resta 12:30.
-- Storie: una sola idea per storia, come ora. Gli adesivi link non risultano nelle storie programmate: segnalalo nel riepilogo se non si possono mettere.
-- Non preparare sponsorizzazioni né scrivere cifre di spesa o di risultato. Nel registro annota, se Emanuele lo comunica, importo, giorni e obiettivo della spesa.
-- Scrivi nel registro durata e orario di ogni reel, e la musica se non è Bach.
-- LinkedIn: resta sospeso, nessun post.
+- Contesto: senza spesa il profilo raggiunge 100 account a settimana; un post 9–17 persone, una storia 30–40. Zero commenti con parola chiave da due settimane, zero download da cinque. Le storie sono il formato che arriva ai follower: curale quanto il post.
+- Rimando alla libreria: l'indirizzo scritto nell'immagine non si tocca e non si misura. Nella storia delle 20:00 scrivi "link in bio" solo se Emanuele ha confermato il link in bio; altrimenti lascia `controlia.it/libreria` e segnala nel riepilogo che manca un link toccabile.
+- Invito nel post: resta uno solo, "Commenta X" con la guida nominata (schema del PLAYBOOK). Non scrivere che la guida arriva "subito".
+- Storie: sostituisci una delle due domande aperte con un invito a rispondere con una parola ("Rispondi a questa storia con METODO e ti mando la guida"). Usalo solo dopo l'ok di Emanuele sulla consegna della guida; fino ad allora segnalalo nel riepilogo.
+- Domande nelle storie: devono avere una risposta di una parola o un numero ("Quanti obiettivi hai scritto?" va bene; "Quale errore non vuoi ripetere?" chiede troppo).
+- Ogni sera, prima di preparare il giorno dopo, leggi gli insight delle storie ancora attive (copertura, visualizzazioni, risposte) e annota una riga nel registro: dopo 24 ore il dato sparisce.
+- Apertura: prima scena e prima riga con un contrasto o una conseguenza ("3 numeri, non 30 report"), non il nome della procedura. Cambia la prima riga da un giorno all'altro: il 24, 26 e 27 dic avevano la stessa struttura.
+- Contenuti da salvare: quando il tema lo permette, fanne una lista di controllo (3 controlli, 3 numeri). Sono i soli con salvataggi.
+- Temi: non riprendere un tema degli ultimi 30 giorni (controlla il registro). Dal 4 gen segui la campagna 1MESE.
+- Formati e orario: segui il calendario approvato; 12:30 resta. Nessuna prova di musica o di orario per ora: con 15 persone a reel non si legge.
+- Non preparare sponsorizzazioni. Se Emanuele comunica una spesa, scrivi nel registro importo, giorni, contenuto, obiettivo e link con UTM prima che parta.
+- Registro: durata, orario e musica di ogni reel, come ora. LinkedIn resta sospeso.
